@@ -1,0 +1,2 @@
+### Porque estudiantes hacen todo en el ultimo momento?
+- Depende de persona. A veces es una pereza, a veces - una vida activa con muchas actividades. Por supuesto hay que evaluar prioridades y respetar los profesores que tambien son personas que tienen sus vidas personales. :)
